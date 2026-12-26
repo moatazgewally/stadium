@@ -875,7 +875,7 @@ if (isPublic) {
               </span>
               <span class="bg-indigo-50 text-indigo-700 text-xs px-2.5 py-0.5 rounded-full font-bold">متاح</span>
             </div>
-            <div class="text-xs text-slate-400 mb-3"><i class="fa-solid fa-tag"></i> السعر: 170 ج / ساعة</div>
+            <div class="text-xs text-slate-400 mb-3"><i class="fa-solid fa-tag"></i> السعر: 230 ج / ساعة</div>
             <button onclick="openModal('${s.slot}', ${s.startMins})" class="w-full bg-amber-400 hover:bg-amber-500 text-slate-900 py-2 rounded-xl font-extrabold text-xs flex justify-center items-center gap-1.5 transition">
               <i class="fa-solid fa-plus"></i> احجز الآن
             </button>
@@ -903,7 +903,7 @@ if (isPublic) {
 
     function updateBookingDetails() {
       const hrs = parseFloat(document.getElementById('hours').value) || 0.5;
-      document.getElementById('totalPriceInput').value = hrs * 170;
+      document.getElementById('totalPriceInput').value = hrs * 230;
       const baseMins = parseInt(document.getElementById('modalStartMins').value, 10);
       const isHalf = document.getElementById('isHalfShift').checked;
       if (!isNaN(baseMins)) {
@@ -936,7 +936,7 @@ if (isPublic) {
 
     function calculatePaySummary() {
       const hrs = parseFloat(document.getElementById('payTotalHoursInput').value) || 0;
-      const calculatedTotal = hrs * 170;
+      const calculatedTotal = hrs * 230;
       document.getElementById('payCalculatedTotal').value = calculatedTotal + ' ج';
       const currentDeposit = parseFloat(document.getElementById('payCurrentDeposit').value) || 0;
       const remainingToPay = calculatedTotal - currentDeposit;
@@ -990,7 +990,7 @@ if (isPublic) {
         slotText: document.getElementById('modalSlotText').value,
         startMins: document.getElementById('modalStartMins').value,
         isHalfShift: document.getElementById('isHalfShift').checked,
-        name: name, hours: hrs, total: hrs * 170,
+        name: name, hours: hrs, total: hrs * 230,
         deposit: parseFloat(document.getElementById('deposit').value) || 0,
         phone: document.getElementById('phone').value,
         notes: document.getElementById('notes').value,
